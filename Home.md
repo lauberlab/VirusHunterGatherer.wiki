@@ -1,5 +1,3 @@
-Welcome to the VirusHunterGatherer wiki!
-==================
 <!--- TOC START -->
 
 Table of Contents
