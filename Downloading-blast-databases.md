@@ -1,5 +1,3 @@
-# Downloading blast databases
-
 To utilize the functionalities of VirusHunterGatherer tool, it is essential to have the blast databases, including refseq_protein, viral_genomic, and filter, installed on your system. NCBI provides a convenient perl script [`update_blastdb.pl`](https://www.ncbi.nlm.nih.gov/IEB/ToolBox/CPP_DOC/lxr/source/src/app/blast/update_blastdb.pl) to download and update these databases.
 
 **Example:**
