@@ -15,8 +15,8 @@ To utilize the functionalities of VirusHunterGatherer tool, it is essential to h
 ```
 # download refseq_protein via NCBI's update script
 echo "--- UPDATING refseq_protein ---"
-../update_blastdb.pl --decompress refseq_protein > x_download.log 2>&1
-../update_blastdb.pl refseq_protein > x_download.log 2>&1
+update_blastdb.pl --decompress refseq_protein > x_download.log 2>&1
+update_blastdb.pl refseq_protein > x_download.log 2>&1
 
 for gzf in *.tar.gz
 do
